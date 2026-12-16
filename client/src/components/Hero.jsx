@@ -53,7 +53,7 @@ export default function Hero() {
         <div className="lg:col-span-6 w-full">
           <div className="relative rounded-lg overflow-hidden border border-outline shadow-[0_1px_3px_rgba(0,0,0,0.06)] bg-surface-variant">
             <img
-              src="https://lh3.googleusercontent.com/aida/ALJJyrAz8XGjPpJIrP1T3xOfkRoaLLHNrz9jKIfwCoJLpmbBxhVtiNypIHKFedF4MSVIT7ltTHBN8F-U5VqN8qEgi36z3qZp1Cmndvxdo9L3AAb7UK6H8DOwHxYBrd0mJrN2DKqMqprNmHjuuvURAeZYEmJefIwC9oIOni4OdZ4nPH6ASZfrN7CQLKrDWJl6uJMGNJEmpbycY69f4MS2I4U3x4NW0aWxs_wVVqUL_tf2hJa4W0f8x5E"
+              src="/images/hero-learners.jpg"
               alt="Mavuno School learners in forest green and gold uniforms collaborating in the sunlit Nairobi campus courtyard"
               loading="eager"
               className="w-full h-[300px] sm:h-[420px] object-cover"
