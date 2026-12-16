@@ -32,7 +32,7 @@ export default function CbcOverview() {
         <div className="lg:col-span-5 w-full">
           <div className="rounded-md overflow-hidden border border-outline shadow-[0_1px_3px_rgba(0,0,0,0.06)] bg-surface">
             <img
-              src="https://lh3.googleusercontent.com/aida/ALJJyrCxS0gUk3RJmoe6wFI_mh6NkTsfgaVhD9aNkKDfHB1YlNEj7b7kSy4RSpAYInzYQoByCRpiUnSS4PB-rmhWtiFkBYoK_EMMZ8clzEYG2ktjKzm2p4Lt9mv-A2IrnHV5WWvlhbb9VHlMmY89Z-fzJ-KwTN_HJLOpuZoMX2HyGzjGTjNJ9hd8v-qQCBfjChtJMd2G_f1hapjjs0eSOVwq66B2L52wqGE0_gTPUMkQejh_MwKW5aJ9"
+              src="/images/cbc-learners.jpg"
               alt="Kenyan primary learners engaged in a hands-on CBC science and digital literacy lesson"
               loading="lazy"
               className="w-full h-[260px] sm:h-[360px] object-cover"
